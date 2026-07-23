@@ -1,0 +1,27 @@
+{
+  "name": "criador-conteudo",
+  "version": "1.0.0",
+  "description": "Sistema de geracao automatica de posts e legendas para o Instagram da AeroSimulados, usando IA e seguindo as regras de copywriting definidas para a marca.",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "cli": "node src/index.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "instagram",
+    "conteudo",
+    "ia",
+    "copywriting",
+    "aerosimulados"
+  ],
+  "author": "Fabio",
+  "license": "UNLICENSED",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.1"
+  }
+}
